@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "25faa73d-3a0b-4edb-a7c2-6f145faf49b5",
+  "startedAt": "2026-11-24T08:56:22.944Z",
+  "project": "Shared profile checks",
+  "profile": "broken",
+  "browser": "none",
+  "test": "Save with plugin.ts",
+  "source": {
+    "file": "Save with plugin.ts",
+    "sha256": "c74d92a80c506be12d0cf00776714a85267448aa0c80190ab3dbd8d96e41c890"
+  },
+  "outcome": "failed",
+  "steps": [
+    {
+      "action": "callKeyword",
+      "target": "account-checks/verify-saved-name",
+      "status": "failed",
+      "durationMs": 374,
+      "reason": "The Android text differed from the expected value."
+    },
+    {
+      "action": "mobile.tap",
+      "target": "profile",
+      "status": "passed",
+      "durationMs": 1,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ]
+    },
+    {
+      "action": "mobile.setText",
+      "target": "name",
+      "status": "passed",
+      "durationMs": 0,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ]
+    },
+    {
+      "action": "mobile.tap",
+      "target": "save",
+      "status": "passed",
+      "durationMs": 0,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ]
+    },
+    {
+      "action": "mobile.tap",
+      "target": "profile",
+      "status": "passed",
+      "durationMs": 0,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ]
+    },
+    {
+      "action": "mobile.verifyText",
+      "target": "name",
+      "status": "failed",
+      "durationMs": 362,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ],
+      "expected": "Team QA",
+      "actual": "Original",
+      "reason": "The Android text differed from the expected value."
+    }
+  ],
+  "reason": "The Android text differed from the expected value.",
+  "android": "fixture"
+}

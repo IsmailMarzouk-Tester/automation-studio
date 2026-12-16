@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>API and browser profiles</title><style>body{background:#10151c;color:#e8edf4;font:15px/1.6 system-ui;margin:0 auto;max-width:940px;padding:34px 20px}h2{font-size:18px}section{padding:12px 18px;margin-top:14px;background:#18222e;border:1px solid #354558;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#cbdbe9}summary{cursor:pointer;color:#adf0d2}</style><main><h1>API and browser profiles</h1><p><strong>FAILED</strong> · 2 cases</p><section><h2>API/Record Lifecycle.ts</h2><p>API and browser profiles / broken / chrome · <strong>FAILED</strong></p><p>The response differed from the expected value.</p><details open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+1. PASSED sendRequest records/create
+2. PASSED extractValue $.id
+3. PASSED verifyStatusCode
+4. PASSED verifyHeader x-fixture
+5. PASSED verifySchema record
+6. PASSED sendRequest records/query
+7. PASSED verifyStatusCode
+8. FAILED verifyJsonValue $.data.profile.name
+The response differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;
+9. PASSED sendRequest records/delete
+10. PASSED verifyStatusCode
+11. PASSED sendRequest records/read
+12. PASSED verifyStatusCode</pre></details></section><section><h2>API/Check Prepared Profile.ts</h2><p>API and browser profiles / broken / chrome · <strong>FAILED</strong></p><p>The actual value differed from the expected value.</p><details open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+1. PASSED sendRequest records/create
+2. PASSED extractValue $.id
+3. PASSED verifyStatusCode
+4. PASSED openBrowser
+5. FAILED verifyText profile/record-name
+The actual value differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;
+6. PASSED sendRequest records/delete
+7. PASSED verifyStatusCode
+8. PASSED sendRequest records/read
+9. PASSED verifyStatusCode</pre></details></section></main></html>

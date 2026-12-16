@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "name": "API and browser profiles",
+  "tests": [
+    { "test": "API/Record Lifecycle.ts", "tags": ["api", "smoke"] },
+    { "test": "API/Check Prepared Profile.ts", "tags": ["mixed", "smoke"] }
+  ]
+}

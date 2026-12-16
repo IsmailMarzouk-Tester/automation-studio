@@ -1,0 +1,5 @@
+{
+  "kind": "css",
+  "value": "input#display-name",
+  "alternatives": [{ "kind": "label", "value": "Display name" }]
+}

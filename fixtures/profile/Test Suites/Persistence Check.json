@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "name": "Persistence Check",
+  "retries": 1,
+  "tests": [{ "test": "Save Profile.ts", "tags": ["smoke"] }]
+}

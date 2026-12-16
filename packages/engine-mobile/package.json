@@ -1,0 +1,7 @@
+{
+  "name": "@studio/engine-mobile",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "dependencies": { "webdriverio": "9.31.8" }
+}

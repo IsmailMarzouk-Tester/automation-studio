@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="Retry diagnosis" tests="2" failures="1" errors="0" skipped="0" time="0.357">
+<testcase name="Sync.ts" classname="Retry diagnosis / healthy / Android" time="0.357"><failure message="Passed only after retry. Review the failed attempt.">Passed only after retry. Review the failed attempt.
+Attempt 1: failed
+Run ID: 30dbb9a1-1e8e-48d4-b84c-90c2cafdf574
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Saved&quot;
+Actual: &quot;Old&quot;
+
+Attempt 2: passed
+Run ID: 60369dcd-1dd5-4ae4-afbd-c32b17d7fa6e
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.verifyText name</failure><system-out>Attempt 1: failed
+Run ID: 30dbb9a1-1e8e-48d4-b84c-90c2cafdf574
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Saved&quot;
+Actual: &quot;Old&quot;
+
+Attempt 2: passed
+Run ID: 60369dcd-1dd5-4ae4-afbd-c32b17d7fa6e
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.verifyText name</system-out></testcase>
+<testcase name="Profile persists.ts" classname="Retry diagnosis / healthy / Android" time="0.000"><system-out>Attempt 1: passed
+Run ID: 8693b222-afe8-4e09-b8cc-8342f3499b7a
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. PASSED mobile.verifyText name</system-out></testcase>
+</testsuite></testsuites>

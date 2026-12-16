@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "name": "Profile persistence from Excel",
+  "tests": [{
+    "test": "Profile persists.ts",
+    "tags": ["excel"],
+    "data": {
+      "file": "profiles.xlsx",
+      "sheet": "Profiles",
+      "bindings": { "displayName": "Display name" }
+    }
+  }]
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "name": "Ten profile rows",
+  "retries": 0,
+  "tests": [{
+    "test": "Saved Profile Data.ts",
+    "tags": ["acceptance"],
+    "data": { "file": "browser-acceptance.csv", "bindings": { "displayName": "name" } }
+  }]
+}

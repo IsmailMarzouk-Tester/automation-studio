@@ -1,0 +1,9 @@
+{
+  "baseUrl": "https://studio-fixture.test/broken",
+  "timeoutMs": 450,
+  "runTimeoutMs": 9000,
+  "windows": {
+    "serverUrl": "http://127.0.0.1:4723",
+    "app": "Studio.Settings.Fixture"
+  }
+}

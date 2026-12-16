@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Windows settings journeys</title><style>body{background:#10151c;color:#e8edf4;font:15px/1.6 system-ui;margin:0 auto;max-width:940px;padding:34px 20px}h2{font-size:18px}section{padding:12px 18px;margin-top:14px;background:#18222e;border:1px solid #354558;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#cbdbe9}summary{cursor:pointer;color:#adf0d2}a{color:#a5d7ff}code,h2,a,dd{overflow-wrap:anywhere}.metrics{display:flex;flex-wrap:wrap;gap:14px 28px}.metrics dd{margin:0;font-size:1.45rem;font-weight:650}.metrics dt{color:#c6d3df}.failed-check{border-left:4px solid #fbab91}.failed-check dd{margin-left:0}</style><main><h1>Windows settings journeys</h1><p><strong>FAILED</strong></p><dl class="metrics" aria-label="Run summary"><div><dt>Test cases</dt><dd>3</dd></div><div><dt>Executed</dt><dd>3</dd></div><div><dt>Attempts</dt><dd>3</dd></div><div><dt>Passed</dt><dd>2</dd></div><div><dt>Failed</dt><dd>1</dd></div></dl><section class="failed-check"><h2>Failed check</h2><a href="#case-0-attempt-0">Save display name.ts · Attempt 1</a><p>windows.verifyText · currentName</p><dl><dt>Expected</dt><dd><code>&quot;Team QA&quot;</code></dd><dt>Actual</dt><dd><code>&quot;Original&quot;</code></dd></dl></section><section><h2>Save display name.ts</h2><p>Windows settings journeys / broken / Windows · <strong>FAILED</strong></p><p>The Windows text differed from the expected value.</p><details id="case-0-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 4a2bc65b-52aa-46c6-bb61-be582c0177cf
+Test source: Save display name.ts (SHA-256 f36e462b9d1e345b12bec13ed53240c879a5b64ae4bfcfcf552cb38faa53ac37)
+Windows: simulated fixture
+1. PASSED windows.click settings
+2. PASSED windows.setText displayName
+3. PASSED windows.click save
+4. FAILED windows.verifyText currentName
+The Windows text differed from the expected value.
+Expected: &quot;Team QA&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Cancel changes.ts</h2><p>Windows settings journeys / broken / Windows · <strong>PASSED</strong></p><p>passed</p><details id="case-1-attempt-0"><summary>Attempt 1 · passed</summary><pre>Attempt 1: passed
+Run ID: e613baff-1a95-495d-b30a-454d9d5d3a48
+Test source: Cancel changes.ts (SHA-256 010cfc63e6b43e1874e0b9f5008a385ec9741039527df5771ef7405e0f3cad0a)
+Windows: simulated fixture
+1. PASSED windows.click settings
+2. PASSED windows.setText displayName
+3. PASSED windows.click cancel
+4. PASSED windows.verifyText currentName</pre></details></section><section><h2>About and back.ts</h2><p>Windows settings journeys / broken / Windows · <strong>PASSED</strong></p><p>passed</p><details id="case-2-attempt-0"><summary>Attempt 1 · passed</summary><pre>Attempt 1: passed
+Run ID: 5be2209f-556b-4c0e-ac87-af8d78c595e4
+Test source: About and back.ts (SHA-256 52aad0b379fa1bdd511d526939eb606f7c6b7e079f8c90775f05ffec611ace1c)
+Windows: simulated fixture
+1. PASSED windows.click about
+2. PASSED windows.verifyText version
+3. PASSED windows.click back
+4. PASSED windows.verifyVisible settings</pre></details></section></main></html>

@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Retry diagnosis</title><style>body{background:#10151c;color:#e8edf4;font:15px/1.6 system-ui;margin:0 auto;max-width:940px;padding:34px 20px}h2{font-size:18px}section{padding:12px 18px;margin-top:14px;background:#18222e;border:1px solid #354558;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#cbdbe9}summary{cursor:pointer;color:#adf0d2}a{color:#a5d7ff}code,h2,a,dd{overflow-wrap:anywhere}.metrics{display:flex;flex-wrap:wrap;gap:14px 28px}.metrics dd{margin:0;font-size:1.45rem;font-weight:650}.metrics dt{color:#c6d3df}.failed-check{border-left:4px solid #fbab91}.failed-check dd{margin-left:0}</style><main><h1>Retry diagnosis</h1><p><strong>FLAKY</strong></p><dl class="metrics" aria-label="Run summary"><div><dt>Test cases</dt><dd>2</dd></div><div><dt>Executed</dt><dd>2</dd></div><div><dt>Attempts</dt><dd>3</dd></div><div><dt>Retries</dt><dd>1</dd></div><div><dt>Passed</dt><dd>1</dd></div><div><dt>Flaky</dt><dd>1</dd></div></dl><section class="failed-check"><h2>Failed attempt before recovery</h2><a href="#case-0-attempt-0">Sync.ts · Attempt 1</a><p>mobile.verifyText · name</p><dl><dt>Expected</dt><dd><code>&quot;Saved&quot;</code></dd><dt>Actual</dt><dd><code>&quot;Old&quot;</code></dd></dl></section><section><h2>Sync.ts</h2><p>Retry diagnosis / healthy / Android · <strong>FLAKY</strong></p><p>Passed only after retry. Review the failed attempt.</p><details id="case-0-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 30dbb9a1-1e8e-48d4-b84c-90c2cafdf574
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Saved&quot;
+Actual: &quot;Old&quot;</pre></details><details id="case-0-attempt-1"><summary>Attempt 2 · passed</summary><pre>Attempt 2: passed
+Run ID: 60369dcd-1dd5-4ae4-afbd-c32b17d7fa6e
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.verifyText name</pre></details></section><section><h2>Profile persists.ts</h2><p>Retry diagnosis / healthy / Android · <strong>PASSED</strong></p><p>passed</p><details id="case-1-attempt-0"><summary>Attempt 1 · passed</summary><pre>Attempt 1: passed
+Run ID: 8693b222-afe8-4e09-b8cc-8342f3499b7a
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. PASSED mobile.verifyText name</pre></details></section></main></html>

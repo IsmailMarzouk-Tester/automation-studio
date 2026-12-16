@@ -1,0 +1,25 @@
+{
+  "name": "@studio/studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/main.mjs",
+  "scripts": {
+    "build": "node desktop/build.mjs",
+    "start": "pnpm build && electron .",
+    "test:desktop": "pnpm build && node --test desktop/desktop.integration.ts"
+  },
+  "dependencies": {
+    "webdriverio": "9.31.8",
+    "monaco-editor": "0.52.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "electron": "45.4.1",
+    "esbuild": "0.27.2"
+  }
+}

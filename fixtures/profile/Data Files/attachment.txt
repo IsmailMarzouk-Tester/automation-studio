@@ -1,0 +1,1 @@
+Synthetic project-local attachment for browser tests.

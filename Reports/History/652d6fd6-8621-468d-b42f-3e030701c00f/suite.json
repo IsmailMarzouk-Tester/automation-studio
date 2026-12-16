@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "652d6fd6-8621-468d-b42f-3e030701c00f",
+  "startedAt": "2026-11-24T22:14:34.291Z",
+  "project": "Windows settings",
+  "name": "Windows settings journeys",
+  "browser": "chromium",
+  "profile": "healthy",
+  "excludedDrafts": [],
+  "outcome": "passed",
+  "cases": [
+    {
+      "test": "Save display name.ts",
+      "row": null,
+      "outcome": "passed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "9148aae1-4eca-41a4-9bc4-2102c2d55538",
+          "startedAt": "2026-11-24T22:14:34.305Z",
+          "project": "Windows settings",
+          "profile": "healthy",
+          "browser": "none",
+          "test": "Save display name.ts",
+          "source": {
+            "file": "Save display name.ts",
+            "sha256": "f36e462b9d1e345b12bec13ed53240c879a5b64ae4bfcfcf552cb38faa53ac37"
+          },
+          "outcome": "passed",
+          "steps": [
+            {
+              "action": "windows.click",
+              "target": "settings",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "windows.setText",
+              "target": "displayName",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "windows.click",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "windows.verifyText",
+              "target": "currentName",
+              "status": "passed",
+              "durationMs": 1,
+              "expected": "Team QA",
+              "actual": "Team QA"
+            }
+          ],
+          "windows": "fixture"
+        }
+      ]
+    },
+    {
+      "test": "Cancel changes.ts",
+      "row": null,
+      "outcome": "passed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "179b1187-3304-43c3-af51-ed95bfda760c",
+          "startedAt": "2026-11-24T22:14:34.320Z",
+          "project": "Windows settings",
+          "profile": "healthy",
+          "browser": "none",
+          "test": "Cancel changes.ts",
+          "source": {
+            "file": "Cancel changes.ts",
+            "sha256": "010cfc63e6b43e1874e0b9f5008a385ec9741039527df5771ef7405e0f3cad0a"
+          },
+          "outcome": "passed",
+          "steps": [
+            {
+              "action": "windows.click",
+              "target": "settings",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "windows.setText",
+              "target": "displayName",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "windows.click",
+              "target": "cancel",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "windows.verifyText",
+              "target": "currentName",
+              "status": "passed",
+              "durationMs": 0,
+              "expected": "Original",
+              "actual": "Original"
+            }
+          ],
+          "windows": "fixture"
+        }
+      ]
+    },
+    {
+      "test": "About and back.ts",
+      "row": null,
+      "outcome": "passed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "de91bc24-9187-43e6-a47d-c01f84d0cf7d",
+          "startedAt": "2026-11-24T22:14:34.328Z",
+          "project": "Windows settings",
+          "profile": "healthy",
+          "browser": "none",
+          "test": "About and back.ts",
+          "source": {
+            "file": "About and back.ts",
+            "sha256": "52aad0b379fa1bdd511d526939eb606f7c6b7e079f8c90775f05ffec611ace1c"
+          },
+          "outcome": "passed",
+          "steps": [
+            {
+              "action": "windows.click",
+              "target": "about",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "windows.verifyText",
+              "target": "version",
+              "status": "passed",
+              "durationMs": 0,
+              "expected": "1.0",
+              "actual": "1.0"
+            },
+            {
+              "action": "windows.click",
+              "target": "back",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "windows.verifyVisible",
+              "target": "settings",
+              "status": "passed",
+              "durationMs": 0
+            }
+          ],
+          "windows": "fixture"
+        }
+      ]
+    }
+  ]
+}

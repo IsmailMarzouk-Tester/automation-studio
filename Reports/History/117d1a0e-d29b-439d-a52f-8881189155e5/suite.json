@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "id": "117d1a0e-d29b-439d-a52f-8881189155e5",
+  "startedAt": "2026-11-24T08:56:15.877Z",
+  "project": "Android journeys",
+  "name": "Profile persistence from Excel",
+  "browser": "chromium",
+  "profile": "broken",
+  "excludedDrafts": [],
+  "outcome": "failed",
+  "cases": [
+    {
+      "test": "Profile persists.ts",
+      "row": 1,
+      "outcome": "passed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "5efe4163-c28e-45f2-a1f6-c8498ef565fa",
+          "startedAt": "2026-11-24T08:56:20.996Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "passed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0,
+              "expected": "Original",
+              "actual": "Original"
+            }
+          ],
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 2,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 2,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "1add8369-e27f-45b7-bc00-a88ca647eaba",
+          "startedAt": "2026-11-24T08:56:20.964Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 3
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 359,
+              "expected": "Studio QA",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 3,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 3,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "3ce48550-3dc6-45e3-9ff0-b27a1c8f318b",
+          "startedAt": "2026-11-24T08:56:21.006Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 350,
+              "expected": "مستخدم تجريبي",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 4,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 4,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "1df483a8-ef4b-4fa9-92cb-65d7b3b5cd6b",
+          "startedAt": "2026-11-24T08:56:21.052Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 357,
+              "expected": "QA & Support",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 5,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 5,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "c4eadcdd-d1b9-4eb9-884d-1abfcdaf5657",
+          "startedAt": "2026-11-24T08:56:21.369Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 350,
+              "expected": "Équipe QA",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 6,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 6,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "cc7db0ec-7f71-45ab-8226-41c3f6ff37b6",
+          "startedAt": "2026-11-24T08:56:21.400Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 350,
+              "expected": "Leading zero 007",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 8,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 7,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "f5f1dfa2-4636-4d1f-a159-bf830b37dc22",
+          "startedAt": "2026-11-24T08:56:21.496Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 360,
+              "expected": "QA / Cairo",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 9,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 8,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "d3c00131-d874-49ca-9329-2e166532337e",
+          "startedAt": "2026-11-24T08:56:21.793Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 353,
+              "expected": "Tester 08",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 10,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 9,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "5a73f2c6-c185-4592-9ae0-31375a966916",
+          "startedAt": "2026-11-24T08:56:21.837Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 356,
+              "expected": "QA Team 09",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 11,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": 10,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "949efc9d-819e-4e09-a0e9-73e27a1e162c",
+          "startedAt": "2026-11-24T08:56:21.915Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 356,
+              "expected": "Profile 10",
+              "actual": "Original",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ],
+      "excel": {
+        "file": "profiles.xlsx",
+        "sheet": "Profiles",
+        "row": 12,
+        "sha256": "b062c90f1ce161ed08b8f00fbf1b960694bf3eba9c578b7cdae7e537f804fde0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "a56feba8-ef41-473d-aa14-0684c4819f52",
+  "startedAt": "2026-11-24T08:56:06.123Z",
+  "project": "Android journeys",
+  "name": "Android journeys",
+  "browser": "chromium",
+  "profile": "healthy",
+  "excludedDrafts": [],
+  "outcome": "passed",
+  "cases": [
+    {
+      "test": "Profile persists.ts",
+      "row": null,
+      "outcome": "passed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "4147b57c-f7b0-41e5-8575-fe1e2c99f64e",
+          "startedAt": "2026-11-24T08:56:06.164Z",
+          "project": "Android journeys",
+          "profile": "healthy",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "passed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 3
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 1,
+              "expected": "Studio QA",
+              "actual": "Studio QA"
+            }
+          ],
+          "android": "fixture"
+        }
+      ]
+    },
+    {
+      "test": "Reject sign-in.ts",
+      "row": null,
+      "outcome": "passed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "7b4aefa8-481d-4f1b-bd6f-5d783d36d3d8",
+          "startedAt": "2026-11-24T08:56:06.204Z",
+          "project": "Android journeys",
+          "profile": "healthy",
+          "browser": "none",
+          "test": "Reject sign-in.ts",
+          "source": {
+            "file": "Reject sign-in.ts",
+            "sha256": "54c64659e56e51a70dbf2b9b476cc4c314c0a5f558dbf814c16529e315830aee"
+          },
+          "outcome": "passed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "login",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.setText",
+              "target": "username",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "submit",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "status",
+              "status": "passed",
+              "durationMs": 0,
+              "expected": "Sign-in required",
+              "actual": "Sign-in required"
+            }
+          ],
+          "android": "fixture"
+        }
+      ]
+    },
+    {
+      "test": "About and back.ts",
+      "row": null,
+      "outcome": "passed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "164a602a-2f60-4c1d-b1b6-f71796d9a8d1",
+          "startedAt": "2026-11-24T08:56:06.188Z",
+          "project": "Android journeys",
+          "profile": "healthy",
+          "browser": "none",
+          "test": "About and back.ts",
+          "source": {
+            "file": "About and back.ts",
+            "sha256": "d7f920769eb78c091762b024ba8fba7658dc16764bd255e701ae6a5e2327ed1e"
+          },
+          "outcome": "passed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "about",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "version",
+              "status": "passed",
+              "durationMs": 0,
+              "expected": "1.0",
+              "actual": "1.0"
+            },
+            {
+              "action": "mobile.back",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.verifyVisible",
+              "target": "about",
+              "status": "passed",
+              "durationMs": 1
+            }
+          ],
+          "android": "fixture"
+        }
+      ]
+    }
+  ]
+}

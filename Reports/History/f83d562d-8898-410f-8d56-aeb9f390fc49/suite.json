@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "f83d562d-8898-410f-8d56-aeb9f390fc49",
+  "startedAt": "2026-12-06T10:18:39.263Z",
+  "project": "Android journeys",
+  "name": "Retry diagnosis",
+  "browser": "chromium",
+  "profile": "broken",
+  "excludedDrafts": [],
+  "outcome": "failed",
+  "cases": [
+    {
+      "test": "Sync.ts",
+      "row": null,
+      "outcome": "flaky",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "0978fc7c-35d7-4bff-8c4c-3c722c68ec27",
+          "startedAt": "2026-12-06T10:18:39.279Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Sync.ts",
+          "source": {
+            "file": "Sync.ts",
+            "sha256": "32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 1
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 357,
+              "expected": "Saved",
+              "actual": "Old",
+              "failureOutcome": "failed",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        },
+        {
+          "schemaVersion": 1,
+          "id": "b85e9696-34be-45bf-8f75-85bc4e9b7963",
+          "startedAt": "2026-12-06T10:18:39.665Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Sync.ts",
+          "source": {
+            "file": "Sync.ts",
+            "sha256": "32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3"
+          },
+          "outcome": "passed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0,
+              "expected": "Saved",
+              "actual": "Saved"
+            }
+          ],
+          "android": "fixture"
+        }
+      ]
+    },
+    {
+      "test": "Profile persists.ts",
+      "row": null,
+      "outcome": "failed",
+      "attempts": [
+        {
+          "schemaVersion": 1,
+          "id": "1ca65c80-ca7a-43bf-9d66-5788bd7d1910",
+          "startedAt": "2026-12-06T10:18:39.675Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 352,
+              "expected": "Studio QA",
+              "actual": "Original",
+              "failureOutcome": "failed",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        },
+        {
+          "schemaVersion": 1,
+          "id": "4566cdc2-87f9-413d-8f6c-1216166d6d49",
+          "startedAt": "2026-12-06T10:18:40.055Z",
+          "project": "Android journeys",
+          "profile": "broken",
+          "browser": "none",
+          "test": "Profile persists.ts",
+          "source": {
+            "file": "Profile persists.ts",
+            "sha256": "7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3"
+          },
+          "outcome": "failed",
+          "steps": [
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.setText",
+              "target": "name",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "save",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.tap",
+              "target": "profile",
+              "status": "passed",
+              "durationMs": 0
+            },
+            {
+              "action": "mobile.verifyText",
+              "target": "name",
+              "status": "failed",
+              "durationMs": 361,
+              "expected": "Studio QA",
+              "actual": "Original",
+              "failureOutcome": "failed",
+              "reason": "The Android text differed from the expected value."
+            }
+          ],
+          "reason": "The Android text differed from the expected value.",
+          "android": "fixture"
+        }
+      ]
+    }
+  ]
+}

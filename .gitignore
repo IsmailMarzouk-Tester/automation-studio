@@ -1,0 +1,12 @@
+node_modules/
+runs/
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+dist/
+/fixtures/*/Reports/
+*.studio-lock
+*.ts.*.tmp
+*.log

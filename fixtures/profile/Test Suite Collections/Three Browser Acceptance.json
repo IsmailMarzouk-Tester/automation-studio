@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "name": "Three browser acceptance",
+  "parallel": 3,
+  "targets": [
+    { "suite": "Ten Profile Rows.json", "profile": "healthy", "browser": "chrome" },
+    { "suite": "Ten Profile Rows.json", "profile": "healthy", "browser": "firefox" },
+    { "suite": "Ten Profile Rows.json", "profile": "healthy", "browser": "webkit" }
+  ]
+}

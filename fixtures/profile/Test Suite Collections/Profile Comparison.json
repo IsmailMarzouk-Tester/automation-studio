@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "name": "Profile Comparison",
+  "parallel": 2,
+  "targets": [
+    { "suite": "Persistence Check.json", "profile": "healthy", "browser": "chrome" },
+    { "suite": "Persistence Check.json", "profile": "broken", "browser": "chrome" }
+  ]
+}

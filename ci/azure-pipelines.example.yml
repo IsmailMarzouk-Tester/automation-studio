@@ -1,0 +1,82 @@
+trigger: none
+pr: none
+
+parameters:
+  - name: fixtureTest
+    type: string
+    default: profile-save
+    values: [profile-save, api-only, api-and-browser, android-sample, windows-sample, excel-profiles]
+  - name: fixtureProfile
+    type: string
+    default: healthy
+    values: [healthy, broken]
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  REPORT_ROOT: $(Build.ArtifactStagingDirectory)/automation-studio
+  TEST_VERSION: $(Build.SourceVersion)
+  TEST_PROFILE: ${{ parameters.fixtureProfile }}
+  FIXTURE_TEST: ${{ parameters.fixtureTest }}
+  ${{ if eq(parameters.fixtureTest, 'excel-profiles') }}:
+    STUDIO_PYTHON: $(Agent.TempDirectory)/studio-excel/bin/python
+
+steps:
+  - checkout: self
+
+  - task: UseNode@1
+    inputs:
+      version: '24.x'
+
+  - script: node ci/run-fixture.mjs --prepare
+    displayName: Prepare versioned report artifacts
+
+  - ${{ if eq(parameters.fixtureTest, 'excel-profiles') }}:
+    - task: UsePythonVersion@0
+      inputs:
+        versionSpec: '3.12'
+    - script: python -m venv "$(Agent.TempDirectory)/studio-excel"
+      displayName: Create the Excel reader environment
+    - script: '"$(Agent.TempDirectory)/studio-excel/bin/python" -m pip install -r packages/runner/excel-requirements.txt'
+      displayName: Install the pinned workbook reader
+    - script: '"$(Agent.TempDirectory)/studio-excel/bin/python" -I -B test/test_excel_data.py'
+      displayName: Test workbook conversion
+    - script: node --run test:excel
+      displayName: Test spreadsheet-driven suites
+
+  - ${{ if in(parameters.fixtureTest, 'api-only', 'android-sample', 'windows-sample', 'excel-profiles') }}:
+    - script: node --run test:offline
+      displayName: Run the offline regression suite
+
+  - ${{ if in(parameters.fixtureTest, 'profile-save', 'api-and-browser') }}:
+    - script: npx --yes pnpm@10.12.4 install --frozen-lockfile --ignore-scripts
+      displayName: Install locked workspace dependencies
+    - script: npx --yes pnpm@10.12.4 exec playwright install --with-deps chromium
+      displayName: Install the Chromium test browser
+    - script: npx --yes pnpm@10.12.4 build
+      displayName: Check workspace types
+    - script: npx --yes pnpm@10.12.4 test
+      displayName: Run workspace tests
+
+  - script: node ci/run-fixture.mjs
+    displayName: Run the selected fixture and publish its exit status
+
+  - script: node packages/cli/cli.ts history --output "$(REPORT_ROOT)"
+    condition: succeededOrFailed()
+    displayName: Build the local history dashboard for the published reports
+
+  - task: PublishTestResults@2
+    condition: succeededOrFailed()
+    inputs:
+      testResultsFormat: JUnit
+      searchFolder: $(Build.ArtifactStagingDirectory)/automation-studio
+      testResultsFiles: '**/junit.xml'
+      failTaskOnFailedTests: false
+      failTaskOnMissingResultsFile: false
+
+  - task: PublishPipelineArtifact@1
+    condition: succeededOrFailed()
+    inputs:
+      targetPath: $(Build.ArtifactStagingDirectory)/automation-studio
+      artifact: automation-studio-tests

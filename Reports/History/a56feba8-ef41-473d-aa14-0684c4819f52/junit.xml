@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="Android journeys" tests="3" failures="0" errors="0" skipped="0" time="0.010">
+<testcase name="Profile persists.ts" classname="Android journeys / healthy / Android" time="0.006"><system-out>Attempt 1: passed
+Run ID: 4147b57c-f7b0-41e5-8575-fe1e2c99f64e
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. PASSED mobile.verifyText name</system-out></testcase>
+<testcase name="Reject sign-in.ts" classname="Android journeys / healthy / Android" time="0.001"><system-out>Attempt 1: passed
+Run ID: 7b4aefa8-481d-4f1b-bd6f-5d783d36d3d8
+Test source: Reject sign-in.ts (SHA-256 54c64659e56e51a70dbf2b9b476cc4c314c0a5f558dbf814c16529e315830aee)
+Android: simulated fixture
+1. PASSED mobile.tap login
+2. PASSED mobile.setText username
+3. PASSED mobile.tap submit
+4. PASSED mobile.verifyText status</system-out></testcase>
+<testcase name="About and back.ts" classname="Android journeys / healthy / Android" time="0.003"><system-out>Attempt 1: passed
+Run ID: 164a602a-2f60-4c1d-b1b6-f71796d9a8d1
+Test source: About and back.ts (SHA-256 d7f920769eb78c091762b024ba8fba7658dc16764bd255e701ae6a5e2327ed1e)
+Android: simulated fixture
+1. PASSED mobile.tap about
+2. PASSED mobile.verifyText version
+3. PASSED mobile.back
+4. PASSED mobile.verifyVisible about</system-out></testcase>
+</testsuite></testsuites>

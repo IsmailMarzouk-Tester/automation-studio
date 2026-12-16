@@ -1,0 +1,5 @@
+{
+  "platform": "android",
+  "kind": "accessibilityId",
+  "value": "login"
+}

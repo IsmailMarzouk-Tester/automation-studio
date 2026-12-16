@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="Retry diagnosis" tests="2" failures="2" errors="0" skipped="0" time="1.071">
+<testcase name="Sync.ts" classname="Retry diagnosis / broken / Android" time="0.358"><failure message="Passed only after retry. Review the failed attempt.">Passed only after retry. Review the failed attempt.
+Attempt 1: failed
+Run ID: 0978fc7c-35d7-4bff-8c4c-3c722c68ec27
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Saved&quot;
+Actual: &quot;Old&quot;
+
+Attempt 2: passed
+Run ID: b85e9696-34be-45bf-8f75-85bc4e9b7963
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.verifyText name</failure><system-out>Attempt 1: failed
+Run ID: 0978fc7c-35d7-4bff-8c4c-3c722c68ec27
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Saved&quot;
+Actual: &quot;Old&quot;
+
+Attempt 2: passed
+Run ID: b85e9696-34be-45bf-8f75-85bc4e9b7963
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.verifyText name</system-out></testcase>
+<testcase name="Profile persists.ts" classname="Retry diagnosis / broken / Android" time="0.713"><failure message="The Android text differed from the expected value.">The Android text differed from the expected value.
+Attempt 1: failed
+Run ID: 1ca65c80-ca7a-43bf-9d66-5788bd7d1910
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;
+
+Attempt 2: failed
+Run ID: 4566cdc2-87f9-413d-8f6c-1216166d6d49
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;</failure><system-out>Attempt 1: failed
+Run ID: 1ca65c80-ca7a-43bf-9d66-5788bd7d1910
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;
+
+Attempt 2: failed
+Run ID: 4566cdc2-87f9-413d-8f6c-1216166d6d49
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;</system-out></testcase>
+</testsuite></testsuites>

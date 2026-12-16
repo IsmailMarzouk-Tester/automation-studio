@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Retry diagnosis</title><style>body{background:#10151c;color:#e8edf4;font:15px/1.6 system-ui;margin:0 auto;max-width:940px;padding:34px 20px}h2{font-size:18px}section{padding:12px 18px;margin-top:14px;background:#18222e;border:1px solid #354558;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#cbdbe9}summary{cursor:pointer;color:#adf0d2}a{color:#a5d7ff}code,h2,a,dd{overflow-wrap:anywhere}.metrics{display:flex;flex-wrap:wrap;gap:14px 28px}.metrics dd{margin:0;font-size:1.45rem;font-weight:650}.metrics dt{color:#c6d3df}.failed-check{border-left:4px solid #fbab91}.failed-check dd{margin-left:0}</style><main><h1>Retry diagnosis</h1><p><strong>FAILED</strong></p><dl class="metrics" aria-label="Run summary"><div><dt>Test cases</dt><dd>2</dd></div><div><dt>Executed</dt><dd>2</dd></div><div><dt>Attempts</dt><dd>4</dd></div><div><dt>Retries</dt><dd>2</dd></div><div><dt>Failed</dt><dd>1</dd></div><div><dt>Flaky</dt><dd>1</dd></div></dl><section class="failed-check"><h2>Failed check</h2><a href="#case-1-attempt-1">Profile persists.ts · Attempt 2</a><p>mobile.verifyText · name</p><dl><dt>Expected</dt><dd><code>&quot;Studio QA&quot;</code></dd><dt>Actual</dt><dd><code>&quot;Original&quot;</code></dd></dl></section><section><h2>Sync.ts</h2><p>Retry diagnosis / broken / Android · <strong>FLAKY</strong></p><p>Passed only after retry. Review the failed attempt.</p><details id="case-0-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 0978fc7c-35d7-4bff-8c4c-3c722c68ec27
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Saved&quot;
+Actual: &quot;Old&quot;</pre></details><details id="case-0-attempt-1"><summary>Attempt 2 · passed</summary><pre>Attempt 2: passed
+Run ID: b85e9696-34be-45bf-8f75-85bc4e9b7963
+Test source: Sync.ts (SHA-256 32bb0a9e8ebf836b24964bfdbcaf2e78c053b5b071e99f24e1ba72ace587abd3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.verifyText name</pre></details></section><section><h2>Profile persists.ts</h2><p>Retry diagnosis / broken / Android · <strong>FAILED</strong></p><p>The Android text differed from the expected value.</p><details id="case-1-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 1ca65c80-ca7a-43bf-9d66-5788bd7d1910
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;</pre></details><details id="case-1-attempt-1" open><summary>Attempt 2 · failed</summary><pre>Attempt 2: failed
+Run ID: 4566cdc2-87f9-413d-8f6c-1216166d6d49
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;</pre></details></section></main></html>

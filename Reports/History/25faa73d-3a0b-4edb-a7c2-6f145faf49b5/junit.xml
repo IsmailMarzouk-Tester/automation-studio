@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="Save with plugin.ts" tests="1" failures="1" errors="0" skipped="0" time="0.363">
+<testcase name="Save with plugin.ts" classname="broken / none" time="0.363"><failure message="The Android text differed from the expected value.">The Android text differed from the expected value.
+Attempt 1: failed
+Run ID: 25faa73d-3a0b-4edb-a7c2-6f145faf49b5
+Test source: Save with plugin.ts (SHA-256 c74d92a80c506be12d0cf00776714a85267448aa0c80190ab3dbd8d96e41c890)
+Android: simulated fixture
+1. FAILED callKeyword account-checks/verify-saved-name
+The Android text differed from the expected value.
+2. PASSED mobile.tap profile [keyword account-checks/verify-saved-name]
+3. PASSED mobile.setText name [keyword account-checks/verify-saved-name]
+4. PASSED mobile.tap save [keyword account-checks/verify-saved-name]
+5. PASSED mobile.tap profile [keyword account-checks/verify-saved-name]
+6. FAILED mobile.verifyText name [keyword account-checks/verify-saved-name]
+The Android text differed from the expected value.
+Expected: &quot;Team QA&quot;
+Actual: &quot;Original&quot;</failure><system-out>Attempt 1: failed
+Run ID: 25faa73d-3a0b-4edb-a7c2-6f145faf49b5
+Test source: Save with plugin.ts (SHA-256 c74d92a80c506be12d0cf00776714a85267448aa0c80190ab3dbd8d96e41c890)
+Android: simulated fixture
+1. FAILED callKeyword account-checks/verify-saved-name
+The Android text differed from the expected value.
+2. PASSED mobile.tap profile [keyword account-checks/verify-saved-name]
+3. PASSED mobile.setText name [keyword account-checks/verify-saved-name]
+4. PASSED mobile.tap save [keyword account-checks/verify-saved-name]
+5. PASSED mobile.tap profile [keyword account-checks/verify-saved-name]
+6. FAILED mobile.verifyText name [keyword account-checks/verify-saved-name]
+The Android text differed from the expected value.
+Expected: &quot;Team QA&quot;
+Actual: &quot;Original&quot;</system-out></testcase>
+</testsuite></testsuites>

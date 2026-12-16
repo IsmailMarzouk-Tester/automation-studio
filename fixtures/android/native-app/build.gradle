@@ -1,0 +1,27 @@
+plugins {
+    id "com.android.application" version "8.7.3"
+}
+
+android {
+    namespace "test.studio.fixture"
+    compileSdk 35
+    defaultConfig {
+        applicationId "test.studio.fixture"
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+    }
+    buildFeatures { buildConfig true }
+    flavorDimensions += "behavior"
+    productFlavors {
+        healthy {
+            dimension "behavior"
+            buildConfigField "boolean", "PERSISTS_NAME", "true"
+        }
+        broken {
+            dimension "behavior"
+            buildConfigField "boolean", "PERSISTS_NAME", "false"
+        }
+    }
+}

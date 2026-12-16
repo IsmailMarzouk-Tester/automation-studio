@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "95f8cdb4-dceb-4c9d-94ef-993e292737e2",
+  "startedAt": "2026-11-24T08:56:14.006Z",
+  "project": "Shared profile checks",
+  "profile": "healthy",
+  "browser": "none",
+  "test": "Save with plugin.ts",
+  "source": {
+    "file": "Save with plugin.ts",
+    "sha256": "c74d92a80c506be12d0cf00776714a85267448aa0c80190ab3dbd8d96e41c890"
+  },
+  "outcome": "passed",
+  "steps": [
+    {
+      "action": "callKeyword",
+      "target": "account-checks/verify-saved-name",
+      "status": "passed",
+      "durationMs": 41
+    },
+    {
+      "action": "mobile.tap",
+      "target": "profile",
+      "status": "passed",
+      "durationMs": 5,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ]
+    },
+    {
+      "action": "mobile.setText",
+      "target": "name",
+      "status": "passed",
+      "durationMs": 1,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ]
+    },
+    {
+      "action": "mobile.tap",
+      "target": "save",
+      "status": "passed",
+      "durationMs": 1,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ]
+    },
+    {
+      "action": "mobile.tap",
+      "target": "profile",
+      "status": "passed",
+      "durationMs": 1,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ]
+    },
+    {
+      "action": "mobile.verifyText",
+      "target": "name",
+      "status": "passed",
+      "durationMs": 1,
+      "keywordPath": [
+        "account-checks/verify-saved-name"
+      ],
+      "expected": "Team QA",
+      "actual": "Team QA"
+    }
+  ],
+  "android": "fixture"
+}

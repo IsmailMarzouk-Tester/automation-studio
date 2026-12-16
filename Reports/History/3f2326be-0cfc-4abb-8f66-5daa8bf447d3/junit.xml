@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="Android journeys" tests="3" failures="1" errors="0" skipped="0" time="0.363">
+<testcase name="Profile persists.ts" classname="Android journeys / broken / Android" time="0.360"><failure message="The Android text differed from the expected value.">The Android text differed from the expected value.
+Attempt 1: failed
+Run ID: af4a43b5-2891-439c-8d3b-941801167214
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;</failure><system-out>Attempt 1: failed
+Run ID: af4a43b5-2891-439c-8d3b-941801167214
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;</system-out></testcase>
+<testcase name="Reject sign-in.ts" classname="Android journeys / broken / Android" time="0.003"><system-out>Attempt 1: passed
+Run ID: 412fd1a0-dfd3-4713-b98b-7969b400bbb4
+Test source: Reject sign-in.ts (SHA-256 54c64659e56e51a70dbf2b9b476cc4c314c0a5f558dbf814c16529e315830aee)
+Android: simulated fixture
+1. PASSED mobile.tap login
+2. PASSED mobile.setText username
+3. PASSED mobile.tap submit
+4. PASSED mobile.verifyText status</system-out></testcase>
+<testcase name="About and back.ts" classname="Android journeys / broken / Android" time="0.000"><system-out>Attempt 1: passed
+Run ID: b84366c8-61f5-482b-bbca-4e192325bf18
+Test source: About and back.ts (SHA-256 d7f920769eb78c091762b024ba8fba7658dc16764bd255e701ae6a5e2327ed1e)
+Android: simulated fixture
+1. PASSED mobile.tap about
+2. PASSED mobile.verifyText version
+3. PASSED mobile.back
+4. PASSED mobile.verifyVisible about</system-out></testcase>
+</testsuite></testsuites>

@@ -1,0 +1,4 @@
+{
+  "baseUrl": "https://studio-fixture.test/broken",
+  "variables": { "demoUser": "Studio QA" }
+}

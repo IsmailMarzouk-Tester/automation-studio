@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="Save with plugin.ts" tests="1" failures="0" errors="0" skipped="0" time="0.009">
+<testcase name="Save with plugin.ts" classname="healthy / none" time="0.009"><system-out>Attempt 1: passed
+Run ID: 95f8cdb4-dceb-4c9d-94ef-993e292737e2
+Test source: Save with plugin.ts (SHA-256 c74d92a80c506be12d0cf00776714a85267448aa0c80190ab3dbd8d96e41c890)
+Android: simulated fixture
+1. PASSED callKeyword account-checks/verify-saved-name
+2. PASSED mobile.tap profile [keyword account-checks/verify-saved-name]
+3. PASSED mobile.setText name [keyword account-checks/verify-saved-name]
+4. PASSED mobile.tap save [keyword account-checks/verify-saved-name]
+5. PASSED mobile.tap profile [keyword account-checks/verify-saved-name]
+6. PASSED mobile.verifyText name [keyword account-checks/verify-saved-name]</system-out></testcase>
+</testsuite></testsuites>

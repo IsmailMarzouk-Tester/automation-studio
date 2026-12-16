@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Android journeys</title><style>body{background:#10151c;color:#e8edf4;font:15px/1.6 system-ui;margin:0 auto;max-width:940px;padding:34px 20px}h2{font-size:18px}section{padding:12px 18px;margin-top:14px;background:#18222e;border:1px solid #354558;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#cbdbe9}summary{cursor:pointer;color:#adf0d2}a{color:#a5d7ff}code,h2,a,dd{overflow-wrap:anywhere}.metrics{display:flex;flex-wrap:wrap;gap:14px 28px}.metrics dd{margin:0;font-size:1.45rem;font-weight:650}.metrics dt{color:#c6d3df}.failed-check{border-left:4px solid #fbab91}.failed-check dd{margin-left:0}</style><main><h1>Android journeys</h1><p><strong>FAILED</strong></p><dl class="metrics" aria-label="Run summary"><div><dt>Test cases</dt><dd>3</dd></div><div><dt>Executed</dt><dd>3</dd></div><div><dt>Attempts</dt><dd>3</dd></div><div><dt>Passed</dt><dd>2</dd></div><div><dt>Failed</dt><dd>1</dd></div></dl><section class="failed-check"><h2>Failed check</h2><a href="#case-0-attempt-0">Profile persists.ts · Attempt 1</a><p>mobile.verifyText · name</p><dl><dt>Expected</dt><dd><code>&quot;Studio QA&quot;</code></dd><dt>Actual</dt><dd><code>&quot;Original&quot;</code></dd></dl></section><section><h2>Profile persists.ts</h2><p>Android journeys / broken / Android · <strong>FAILED</strong></p><p>The Android text differed from the expected value.</p><details id="case-0-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: af4a43b5-2891-439c-8d3b-941801167214
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Reject sign-in.ts</h2><p>Android journeys / broken / Android · <strong>PASSED</strong></p><p>passed</p><details id="case-1-attempt-0"><summary>Attempt 1 · passed</summary><pre>Attempt 1: passed
+Run ID: 412fd1a0-dfd3-4713-b98b-7969b400bbb4
+Test source: Reject sign-in.ts (SHA-256 54c64659e56e51a70dbf2b9b476cc4c314c0a5f558dbf814c16529e315830aee)
+Android: simulated fixture
+1. PASSED mobile.tap login
+2. PASSED mobile.setText username
+3. PASSED mobile.tap submit
+4. PASSED mobile.verifyText status</pre></details></section><section><h2>About and back.ts</h2><p>Android journeys / broken / Android · <strong>PASSED</strong></p><p>passed</p><details id="case-2-attempt-0"><summary>Attempt 1 · passed</summary><pre>Attempt 1: passed
+Run ID: b84366c8-61f5-482b-bbca-4e192325bf18
+Test source: About and back.ts (SHA-256 d7f920769eb78c091762b024ba8fba7658dc16764bd255e701ae6a5e2327ed1e)
+Android: simulated fixture
+1. PASSED mobile.tap about
+2. PASSED mobile.verifyText version
+3. PASSED mobile.back
+4. PASSED mobile.verifyVisible about</pre></details></section></main></html>

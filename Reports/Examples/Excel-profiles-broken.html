@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Profile persistence from Excel</title><style>body{background:#10151c;color:#e8edf4;font:15px/1.6 system-ui;margin:0 auto;max-width:940px;padding:34px 20px}h2{font-size:18px}section{padding:12px 18px;margin-top:14px;background:#18222e;border:1px solid #354558;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#cbdbe9}summary{cursor:pointer;color:#adf0d2}a{color:#a5d7ff}code,h2,a,dd{overflow-wrap:anywhere}.metrics{display:flex;flex-wrap:wrap;gap:14px 28px}.metrics dd{margin:0;font-size:1.45rem;font-weight:650}.metrics dt{color:#c6d3df}.failed-check{border-left:4px solid #fbab91}.failed-check dd{margin-left:0}</style><main><h1>Profile persistence from Excel</h1><p><strong>FAILED</strong></p><dl class="metrics" aria-label="Run summary"><div><dt>Test cases</dt><dd>10</dd></div><div><dt>Executed</dt><dd>10</dd></div><div><dt>Attempts</dt><dd>10</dd></div><div><dt>Passed</dt><dd>1</dd></div><div><dt>Failed</dt><dd>9</dd></div></dl><section class="failed-check"><h2>Failed check</h2><a href="#case-1-attempt-0">Profile persists.ts [profiles.xlsx / Profiles / row 3] · Attempt 1</a><p>mobile.verifyText · name</p><dl><dt>Expected</dt><dd><code>&quot;Studio QA&quot;</code></dd><dt>Actual</dt><dd><code>&quot;Original&quot;</code></dd></dl></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 2]</h2><p>Profile persistence from Excel / broken / Android · <strong>PASSED</strong></p><p>passed</p><details id="case-0-attempt-0"><summary>Attempt 1 · passed</summary><pre>Attempt 1: passed
+Run ID: a34d0f7c-5f65-4009-8273-1b14fd03436c
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. PASSED mobile.verifyText name</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 3]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android text differed from the expected value.</p><details id="case-1-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: b4d13ad3-3bba-4ec3-bcbb-d07c04edbd61
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Studio QA&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 4]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android step exceeded the configured timeout.</p><details id="case-2-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 1fca8062-4dd9-4dc6-8bab-7d520299dbf4
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android step exceeded the configured timeout.
+Expected: &quot;مستخدم تجريبي&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 5]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android text differed from the expected value.</p><details id="case-3-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 10849d32-9dbf-4392-9657-37d13b1fddd6
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;QA &amp; Support&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 6]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android text differed from the expected value.</p><details id="case-4-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 38e6c402-9874-4215-b346-0403a017aa77
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Équipe QA&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 8]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android text differed from the expected value.</p><details id="case-5-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: e8ceeb7b-14e2-455a-bd7d-6a9a1bec31f0
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Leading zero 007&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 9]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android text differed from the expected value.</p><details id="case-6-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 4f2d4d16-26e0-4e2e-9f9d-7dbe677d354e
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;QA / Cairo&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 10]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android step exceeded the configured timeout.</p><details id="case-7-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 672dd088-e55f-48d2-9d24-8e9d052b150f
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android step exceeded the configured timeout.
+Expected: &quot;Tester 08&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 11]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android step exceeded the configured timeout.</p><details id="case-8-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: 49c62960-4b33-47da-a6d4-d8a1fa1756f0
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android step exceeded the configured timeout.
+Expected: &quot;QA Team 09&quot;
+Actual: &quot;Original&quot;</pre></details></section><section><h2>Profile persists.ts [profiles.xlsx / Profiles / row 12]</h2><p>Profile persistence from Excel / broken / Android · <strong>FAILED</strong></p><p>The Android text differed from the expected value.</p><details id="case-9-attempt-0" open><summary>Attempt 1 · failed</summary><pre>Attempt 1: failed
+Run ID: be06511f-895d-451b-ae8d-e2e9b003fe27
+Test source: Profile persists.ts (SHA-256 7fa9eb273b59f1e01a85549aabf5f569d92537ba72d37988d155b0707dbf58e3)
+Android: simulated fixture
+1. PASSED mobile.tap profile
+2. PASSED mobile.setText name
+3. PASSED mobile.tap save
+4. PASSED mobile.tap profile
+5. FAILED mobile.verifyText name
+The Android text differed from the expected value.
+Expected: &quot;Profile 10&quot;
+Actual: &quot;Original&quot;</pre></details></section></main></html>

@@ -1,0 +1,39 @@
+{
+  "name": "automation-studio",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.12.4",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "studio": "node packages/cli/cli.ts",
+    "studio:desktop": "pnpm --filter @studio/studio start",
+    "demo": "node packages/cli/demo.ts",
+    "demo:android": "node packages/cli/demo.ts --android",
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "verify": "pnpm run build && pnpm test && pnpm run test:integrations && pnpm --filter @studio/studio test:desktop",
+    "test:integrations": "node --test --test-concurrency=1 \"packages/*/*.integration.ts\" && node packages/cli/demo.ts",
+    "verify:runtime": "node --test --test-concurrency=1 \"packages/*/*.test.ts\" \"packages/*/*.integration.ts\" && node packages/cli/demo.ts",
+    "test:offline": "node --test packages/runner/readiness.test.ts packages/core/project.test.ts packages/engine-desktop/windows.test.ts packages/core/plugins.test.ts packages/keywords/navigation.test.ts packages/keywords/element-state.test.ts packages/keywords/web-checks.test.ts packages/keywords/mobile-timeout.test.ts packages/runner/failure-video.test.ts packages/engine-api/request.test.ts packages/reporter/report.test.ts packages/studio/project-files.test.ts packages/studio/locator-review.test.ts packages/runner/discovery.test.ts packages/studio/run-case.test.ts packages/studio/run-group.test.ts packages/studio/history.test.ts",
+    "test:portable": "node --run test:offline && node --test --test-name-pattern=\"standalone Android|Android journeys|Appium options|locator lookup|cancellation during startup|suite data preserves|settings persist|protected fields refuse\" packages/engine-mobile/android.test.ts packages/engine-mobile/recorder.test.ts packages/runner/suite.integration.ts packages/studio/create-project.test.ts",
+    "test:api": "node --test packages/engine-api/request.test.ts",
+    "test:excel": "node --test packages/runner/excel.acceptance.ts",
+    "test:mobile": "node --test packages/engine-mobile/*.test.ts",
+    "test:api-mixed": "node --test packages/runner/api.integration.ts",
+    "test:studio": "node --test packages/studio/*.test.ts",
+    "test:git": "node --test packages/studio/git.test.ts",
+    "test:browser": "node --test packages/runner/browser.integration.ts",
+    "test:stability": "node --test packages/runner/stability.integration.ts",
+    "test:recorder": "node --test packages/recorder/recording.integration.ts",
+    "test:suite": "node --test packages/runner/suite.integration.ts",
+    "test:reporter": "node --test packages/reporter/report.test.ts",
+    "test:studio-session": "node --test packages/studio/session.integration.ts"
+  },
+  "dependencies": { "playwright": "1.60.0" },
+  "devDependencies": {
+    "@types/node": "24.0.0",
+    "typescript": "5.9.3",
+    "vitest": "4.1.0"
+  }
+}

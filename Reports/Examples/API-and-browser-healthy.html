@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>API and browser profiles</title><style>body{background:#10151c;color:#e8edf4;font:15px/1.6 system-ui;margin:0 auto;max-width:940px;padding:34px 20px}h2{font-size:18px}section{padding:12px 18px;margin-top:14px;background:#18222e;border:1px solid #354558;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#cbdbe9}summary{cursor:pointer;color:#adf0d2}</style><main><h1>API and browser profiles</h1><p><strong>PASSED</strong> · 2 cases</p><section><h2>API/Record Lifecycle.ts</h2><p>API and browser profiles / healthy / chrome · <strong>PASSED</strong></p><p>passed</p><details><summary>Attempt 1 · passed</summary><pre>Attempt 1: passed
+1. PASSED sendRequest records/create
+2. PASSED extractValue $.id
+3. PASSED verifyStatusCode
+4. PASSED verifyHeader x-fixture
+5. PASSED verifySchema record
+6. PASSED sendRequest records/query
+7. PASSED verifyStatusCode
+8. PASSED verifyJsonValue $.data.profile.name
+9. PASSED sendRequest records/delete
+10. PASSED verifyStatusCode
+11. PASSED sendRequest records/read
+12. PASSED verifyStatusCode</pre></details></section><section><h2>API/Check Prepared Profile.ts</h2><p>API and browser profiles / healthy / chrome · <strong>PASSED</strong></p><p>passed</p><details><summary>Attempt 1 · passed</summary><pre>Attempt 1: passed
+1. PASSED sendRequest records/create
+2. PASSED extractValue $.id
+3. PASSED verifyStatusCode
+4. PASSED openBrowser
+5. PASSED verifyText profile/record-name
+6. PASSED sendRequest records/delete
+7. PASSED verifyStatusCode
+8. PASSED sendRequest records/read
+9. PASSED verifyStatusCode</pre></details></section></main></html>

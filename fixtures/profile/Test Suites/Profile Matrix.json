@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "name": "Profile Matrix",
+  "retries": 0,
+  "tests": [{
+    "test": "Saved Profile Data.ts",
+    "tags": ["smoke"],
+    "data": { "file": "profile-names.csv", "bindings": { "displayName": "name" } }
+  }]
+}

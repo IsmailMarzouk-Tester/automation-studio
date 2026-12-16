@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://studio-fixture.test/healthy",
+  "timeoutMs": 350,
+  "runTimeoutMs": 8000,
+  "android": {
+    "serverUrl": "http://127.0.0.1:4723",
+    "udid": "studio-fixture-android",
+    "appPackage": "test.studio.fixture",
+    "appActivity": ".MainActivity"
+  }
+}

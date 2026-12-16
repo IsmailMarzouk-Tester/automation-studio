@@ -1,0 +1,14 @@
+{
+  "kind": "label",
+  "value": "Username",
+  "alternatives": [
+    {
+      "kind": "css",
+      "value": "input[name=user]"
+    },
+    {
+      "kind": "xpath",
+      "value": "//input[@name='user']"
+    }
+  ]
+}

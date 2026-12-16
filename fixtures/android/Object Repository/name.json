@@ -1,0 +1,5 @@
+{
+  "platform": "android",
+  "kind": "resourceId",
+  "value": "test.studio.fixture:id/name"
+}
